@@ -1,0 +1,4 @@
+github_token.txt
+.env
+node_modules/
+.DS_Store
